@@ -23,6 +23,7 @@
 14. [开发环境与打包](#14-开发环境与打包)
 15. [常见问题 FAQ](#15-常见问题-faq)
 16. [免责声明](#16-免责声明)
+17. [赞助支持](#17-赞助支持)
 
 ---
 
@@ -683,6 +684,17 @@ Windows 用户确认 `mumu_path` 指向正确的 MuMu 12 安装目录（需包�
 - 本项目仅供学习交流使用，完全免费。若通过付费渠道获得，请立即退款并举报。
 - 使用自动化工具存在账号封禁、误操作、资源损失等风险，后果由使用者自行承担。
 - 若遇问题，请优先在 [官方 Issues](https://github.com/hjtr7mymht-dot/WOA_AutoBot/issues) 或 QQ 群 **1067076460** 反馈。
+
+## 17. 赞助支持
+
+> ⚠️ **本软件的持续更新与维护完全依赖用户赞助。若资金不足，项目将被迫停止更新与维护。**
+>
+> 如果您认可 WOA AutoBot 并希望它持续改进，请考虑赞助支持。每一份支持都是项目活下去的动力。
+
+| 微信支付 | 支付宝 |
+|:---:|:---:|
+| ![微信支付](https://raw.githubusercontent.com/hjtr7mymht-dot/WOA_AutoBot/main/assets/donate/wechat_pay.png) | ![支付宝](https://raw.githubusercontent.com/hjtr7mymht-dot/WOA_AutoBot/main/assets/donate/alipay_pay.png) |
+| 微信扫码 | 支付宝扫码 |
 
 ---
 
